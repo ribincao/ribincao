@@ -1,33 +1,14 @@
-<table>
-  <tr><td><strong>Hi, I'm Ribin</strong><br><a href="https://www.caolibin.com/">Blog</a> · <a href="https://www.caolibin.com/playground/">Playground</a> · <a href="https://github.com/ribincao/strudel-dreamcore">Music</a></td></tr>
-  <tr><td align="center">
-    <a href="https://github.com/ribincao/claude-xp-theme" title="Claude XP Theme"><img width="49%" src="assets/claude-xp-theme.png" alt="Claude XP Theme"></a>
-    <a href="https://github.com/ribincao/prompt-gallery" title="Prompt Gallery"><img width="49%" src="assets/prompt-gallery.png" alt="Prompt Gallery"></a>
-    <br>
-    <img width="99%" src="assets/slogan-banner.jpg" alt="Less is more, slow is fast">
-  </td></tr>
-  <tr><td><strong>Language</strong><br>
-    <img src="assets/stack/go.svg" alt="Go">
-    <img src="assets/stack/python.svg" alt="Python">
-  </td></tr>
-  <tr><td><strong>Agents &amp; AI/SI</strong><br>
-    <img src="assets/stack/claude-code.svg" alt="Claude Code">
-    <img src="assets/stack/codex.svg" alt="Codex">
-    <img src="assets/stack/muse.svg" alt="Muse">
-    <img src="assets/stack/grok-bot.svg" alt="Grok Bot">
-  </td></tr>
-  <tr><td><strong>Backend &amp; Data</strong><br>
-    <img src="assets/stack/grpc.svg" alt="gRPC">
-    <img src="assets/stack/mysql.svg" alt="MySQL">
-    <img src="assets/stack/redis.svg" alt="Redis">
-    <img src="assets/stack/mongodb.svg" alt="MongoDB">
-    <img src="assets/stack/elasticsearch.svg" alt="Elasticsearch">
-  </td></tr>
-  <tr><td><strong>Infrastructure</strong><br>
-    <img src="assets/stack/gke.svg" alt="GKE">
-    <img src="assets/stack/aws.svg" alt="AWS">
-    <img src="assets/stack/kubernetes.svg" alt="Kubernetes">
-    <img src="assets/stack/cloudflare.svg" alt="Cloudflare">
-    <img src="assets/stack/vercel.svg" alt="Vercel">
-  </td></tr>
-</table>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ribincao/ribincao/output/shell-dark.svg"><img width="100%" src="https://raw.githubusercontent.com/ribincao/ribincao/output/shell-light.svg" alt="Less is more, slow is fast. A snail whose shell has one rib for every day of my last year on GitHub."></picture>
+
+**Hi, I'm Ribin.** [Blog](https://www.caolibin.com/) · [Playground](https://www.caolibin.com/playground/) · [Music](https://github.com/ribincao/strudel-dreamcore)
+
+<p><a href="https://solar.caolibin.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ribincao/ribincao/output/solar-dark.svg"><img width="50%" src="https://raw.githubusercontent.com/ribincao/ribincao/output/solar-light.svg" alt="Solar: a true-scale solar system, set to the present"></picture></a><a href="https://curves.caolibin.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ribincao/ribincao/output/curves-dark.svg"><img width="50%" src="https://raw.githubusercontent.com/ribincao/ribincao/output/curves-light.svg" alt="Curves: type any function and watch it draw itself"></picture></a><a href="https://body.caolibin.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ribincao/ribincao/output/body-dark.svg"><img width="50%" src="https://raw.githubusercontent.com/ribincao/ribincao/output/body-light.svg" alt="Body Atlas: 2,234 anatomical structures you can click apart"></picture></a><a href="https://github.com/ribincao/sneakpaw"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ribincao/ribincao/output/sneakpaw-dark.svg"><img width="50%" src="https://raw.githubusercontent.com/ribincao/ribincao/output/sneakpaw-light.svg" alt="Sneakpaw: a desk cat that copies your mouse and keys"></picture></a><a href="https://calendar.caolibin.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ribincao/ribincao/output/calendar-dark.svg"><img width="50%" src="https://raw.githubusercontent.com/ribincao/ribincao/output/calendar-light.svg" alt="Calendar: a Chinese perpetual calendar"></picture></a><a href="https://game.caolibin.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ribincao/ribincao/output/game-dark.svg"><img width="50%" src="https://raw.githubusercontent.com/ribincao/ribincao/output/game-light.svg" alt="Arcade: Gomoku, a Rubik’s cube, Angry Cat and more"></picture></a><a href="https://github.com/ribincao/strudel-dreamcore"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ribincao/ribincao/output/strudel-dark.svg"><img width="50%" src="https://raw.githubusercontent.com/ribincao/ribincao/output/strudel-light.svg" alt="Strudel Dreamcore: slow, drifting music, written as code"></picture></a><a href="https://github.com/ribincao/claude-xp-theme"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ribincao/ribincao/output/xp-dark.svg"><img width="50%" src="https://raw.githubusercontent.com/ribincao/ribincao/output/xp-light.svg" alt="Claude XP Theme: a 2001 desktop for the Claude app"></picture></a></p>
+
+**Also open source:** [Prompt Gallery](https://github.com/ribincao/prompt-gallery) · [Ribin Themes](https://github.com/ribincao/ribin-themes) · [Claude Pet](https://github.com/ribincao/claude-pet) · [Retro Media Player](https://github.com/ribincao/retro-media-player) · [Virtual Try-On](https://github.com/ribincao/virtual-tryon-desktop)
+
+**Language:** Go, Python<br>
+**Agents & AI/SI:** Claude Code, Codex, Muse, Grok Bot<br>
+**Backend & data:** gRPC, MySQL, Redis, MongoDB, Elasticsearch<br>
+**Infrastructure:** GKE, AWS, Kubernetes, Cloudflare, Vercel
+
+<sub>Drawn in code by Claude Opus 5.6 and redrawn every morning: the shell gains a day, the planets move on, the moon changes. <a href="art/">How it works</a></sub>

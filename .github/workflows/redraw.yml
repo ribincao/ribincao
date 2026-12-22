@@ -1,0 +1,30 @@
+name: Redraw
+
+on:
+  schedule:
+    - cron: "17 22 * * *" # 06:17 in Taipei
+  push:
+    branches: [main]
+    paths: ["art/**", ".github/workflows/redraw.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: redraw
+
+jobs:
+  redraw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node art/build.mjs dist
+      # One commit, replaced every day, so main keeps a clean history.
+      - name: Publish to the output branch
+        working-directory: dist
+        run: |
+          git init -q -b output
+          git add -- *.svg
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Redraw"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" output
