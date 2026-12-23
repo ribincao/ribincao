@@ -6,11 +6,25 @@ import { shell } from './shell.mjs';
 const out = process.argv[2] ?? 'dist', user = 'ribincao', date = new Date();
 const plates = ['solar', 'curves', 'body', 'sneakpaw', 'calendar', 'game', 'strudel', 'xp'];
 
+// GitHub sometimes hangs or answers 5xx for a few minutes, so wait and ask again.
+async function get(url, waits = [15, 30, 60, 120]) {
+  for (let i = 0; ; i++) {
+    let problem;
+    try {
+      const res = await fetch(url, { signal: AbortSignal.timeout(45e3) });
+      if (res.ok) return await res.text();
+      problem = `HTTP ${res.status}`;
+      if (res.status < 500 && res.status !== 429) i = waits.length; // asking again will not help
+    } catch (e) { problem = e.cause?.code ?? e.message; }
+    if (i >= waits.length) throw new Error(`${url}: ${problem}`);
+    console.log(`${problem}, trying again in ${waits[i]} s`);
+    await new Promise(r => setTimeout(r, waits[i] * 1e3));
+  }
+}
+
 // The public profile page needs no token and shows exactly what visitors see.
 async function contributions() {
-  const res = await fetch(`https://github.com/users/${user}/contributions`);
-  if (!res.ok) throw new Error(`contributions: HTTP ${res.status}`);
-  const html = await res.text(), counts = new Map();
+  const html = await get(`https://github.com/users/${user}/contributions`), counts = new Map();
   for (const [, id, label] of html.matchAll(/<tool-tip[^>]*\bfor="([^"]+)"[^>]*>\s*(No|[\d,]+) contributions? on/g)) counts.set(id, label === 'No' ? 0 : +label.replace(/,/g, ''));
   const days = [];
   for (const [cell] of html.matchAll(/<td[^>]*data-date=[^>]*>/g)) {

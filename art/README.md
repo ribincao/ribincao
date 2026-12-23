@@ -19,7 +19,7 @@ node art/build.mjs dist   # Node 20 or later
 
 ## How it updates
 
-[`redraw.yml`](../.github/workflows/redraw.yml) runs every morning and replaces the single commit on the `output` branch, which is where the README's images point. Contributions come from the public profile page, so there is no token to keep. If that page's markup ever changes, the build fails and yesterday's drawings stay up.
+[`redraw.yml`](../.github/workflows/redraw.yml) runs every morning and replaces the single commit on the `output` branch, which is where the README's images point. Contributions come from the public profile page, so there is no token to keep. If GitHub is slow or returns an error, the build tries five times over several minutes. If it still fails, or the page's markup ever changes, the run fails and yesterday's drawings stay up.
 
 ## Notes
 

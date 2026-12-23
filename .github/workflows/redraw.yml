@@ -2,7 +2,7 @@ name: Redraw
 
 on:
   schedule:
-    - cron: "17 22 * * *" # 06:17 in Taipei
+    - cron: "17 22 * * *" # 06:17 in Taipei; GitHub often starts it hours late
   push:
     branches: [main]
     paths: ["art/**", ".github/workflows/redraw.yml"]
@@ -16,7 +16,7 @@ concurrency: redraw
 jobs:
   redraw:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - run: node art/build.mjs dist
