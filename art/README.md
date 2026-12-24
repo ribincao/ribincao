@@ -26,3 +26,7 @@ node art/build.mjs dist   # Node 20 or later
 - Text is drawn as outlines from `glyphs.json`, since an SVG in an `<img>` cannot load a web font. The font is [Archivo](https://github.com/Omnibus-Type/Archivo) (SIL Open Font License 1.1); `bake-glyphs.mjs` made the file.
 - Every drawing is complete without its animation, so the reduced-motion setting simply stops it.
 - The gap between posters is part of each drawing. They sit at 50% width with no space between the tags in the README; a space there would push the second one onto its own line.
+
+## Who pays
+
+Hobby: no buyer.
